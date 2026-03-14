@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LuxeStay Hotel - Where Comfort Meets Elegance</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.7.2/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top luxury-nav">
+        <div class="container">
+            <a class="navbar-brand luxury-brand" href="index.html">
+                <i class="bi bi-gem text-gold me-2"></i>LuxeStay
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="rooms.html">Rooms & Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+                <div class="navbar-nav">
+                    <a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#loginModal">
+                        <i class="bi bi-person"></i> Login
+                    </a>
+                    <a class="btn btn-gold ms-2" href="#" data-bs-toggle="modal" data-bs-target="#bookingModal">Book Now</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-overlay">
+            <div class="container h-100">
+                <div class="row h-100 align-items-center">
+                    <div class="col-lg-8 mx-auto text-center">
+                        <h1 class="hero-title mb-4">Welcome to LuxeStay</h1>
+                        <p class="hero-subtitle mb-5">Where Comfort Meets Elegance</p>
+                        <div class="hero-buttons">
+                            <a href="rooms.html" class="btn btn-gold btn-lg me-3">Explore Rooms</a>
+                            <a href="#" class="btn btn-outline-light btn-lg" data-bs-toggle="modal" data-bs-target="#bookingModal">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Preview -->
+    <section class="about-preview py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <img src="https://images.pexels.com/photos/271624/pexels-photo-271624.jpeg?auto=compress&cs=tinysrgb&w=800" 
+                         alt="Hotel Lobby" class="img-fluid rounded shadow-lg">
+                </div>
+                <div class="col-lg-6 ps-lg-5">
+                    <h2 class="section-title mb-4">Experience Unmatched Luxury</h2>
+                    <p class="lead mb-4">At LuxeStay, we redefine hospitality through our commitment to excellence, personalized service, and attention to every detail that makes your stay extraordinary.</p>
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h5 class="text-gold">Our Mission</h5>
+                            <p>To provide world-class luxury accommodations with personalized service that exceeds expectations.</p>
+                        </div>
+                        <div class="col-md-6">
+                            <h5 class="text-gold">Our Vision</h5>
+                            <p>To be the premier destination for discerning travelers seeking comfort, elegance, and memorable experiences.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Highlight Features -->
+    <section class="features-section py-5 bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center mb-5">
+                    <h2 class="section-title">Premium Amenities</h2>
+                    <p class="lead">Discover the exceptional services that make your stay unforgettable</p>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6">
+                    <div class="feature-card text-center h-100">
+                        <div class="feature-icon">
+                            <i class="bi bi-wifi text-gold"></i>
+                        </div>
+                        <h5>Free Wi-Fi</h5>
+                        <p>High-speed internet access throughout the property for all your connectivity needs.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="feature-card text-center h-100">
+                        <div class="feature-icon">
+                            <i class="bi bi-flower1 text-gold"></i>
+                        </div>
+                        <h5>Luxury Spa</h5>
+                        <p>Rejuvenate your body and mind with our full-service spa and wellness center.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="feature-card text-center h-100">
+                        <div class="feature-icon">
+                            <i class="bi bi-cup-hot text-gold"></i>
+                        </div>
+                        <h5>Fine Dining</h5>
+                        <p>Experience culinary excellence at our award-winning restaurant with world-class cuisine.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="feature-card text-center h-100">
+                        <div class="feature-icon">
+                            <i class="bi bi-airplane text-gold"></i>
+                        </div>
+                        <h5>Airport Pickup</h5>
+                        <p>Complimentary luxury transportation service to and from the airport.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Guest Testimonials -->
+    <section class="testimonials-section py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center mb-5">
+                    <h2 class="section-title">What Our Guests Say</h2>
+                    <p class="lead">Read about the exceptional experiences of our valued guests</p>
+                </div>
+            </div>
+            <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8">
+                                <div class="testimonial-card text-center">
+                                    <div class="testimonial-image mb-3">
+                                        <img src="https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg?auto=compress&cs=tinysrgb&w=150" 
+                                             alt="Guest" class="rounded-circle">
+                                    </div>
+                                    <div class="stars mb-3">
+                                        <i class="bi bi-star-fill text-gold"></i>
+                                        <i class="bi bi-star-fill text-gold"></i>
+                                        <i class="bi bi-star-fill text-gold"></i>
+                                        <i class="bi bi-star-fill text-gold"></i>
+                                        <i class="bi bi-star-fill text-gold"></i>
+                                    </div>
+                                    <blockquote class="blockquote">
+                                        <p>"An absolutely incredible experience! The service was impeccable, the rooms were stunning, and every detail was perfect. LuxeStay exceeded all our expectations."</p>
+                                        <footer class="blockquote-footer">Sarah Johnson, <cite title="Source Title">Business Executive</cite></footer>
+                                    </blockquote>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8">
+                                <div class="testimonial-card text-center">
+                                    <div class="testimonial-image mb-3">
+                                        <img src="https://images.pexels.com/photos/1222271/pexels-photo-1222271.jpeg?auto=compress&cs=tinysrgb&w=150" 
+                                             alt="Guest" class="rounded-circle">
+                                    </div>
+                                    <div class="stars mb-3">
+                                        <i class="bi bi-star-fill text-gold"></i>
+                                        <i class="bi bi-star-fill text-gold"></i>
+                                        <i class="bi bi-star-fill text-gold"></i>
+                                        <i class="bi bi-star-fill text-gold"></i>
+                                        <i class="bi bi-star-fill text-gold"></i>
+                                    </div>
+                                    <blockquote class="blockquote">
+                                        <p>"From the moment we arrived, we were treated like royalty. The attention to detail and personalized service made our anniversary celebration truly magical."</p>
+                                        <footer class="blockquote-footer">Michael Chen, <cite title="Source Title">Anniversary Guest</cite></footer>
+                                    </blockquote>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8">
+                                <div class="testimonial-card text-center">
+                                    <div class="testimonial-image mb-3">
+                                        <img src="https://images.pexels.com/photos/415829/pexels-photo-415829.jpeg?auto=compress&cs=tinysrgb&w=150" 
+                                             alt="Guest" class="rounded-circle">
+                                    </div>
+                                    <div class="stars mb-3">
+                                        <i class="bi bi-star-fill text-gold"></i>
+                                        <i class="bi bi-star-fill text-gold"></i>
+                                        <i class="bi bi-star-fill text-gold"></i>
+                                        <i class="bi bi-star-fill text-gold"></i>
+                                        <i class="bi bi-star-fill text-gold"></i>
+                                    </div>
+                                    <blockquote class="blockquote">
+                                        <p>"The perfect blend of luxury and comfort. Every amenity was top-notch, and the staff went above and beyond to ensure our stay was perfect."</p>
+                                        <footer class="blockquote-footer">Emma Rodriguez, <cite title="Source Title">Travel Blogger</cite></footer>
+                                    </blockquote>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta-section py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h2 class="section-title text-white mb-4">Reserve Your Stay Today</h2>
+                    <p class="lead text-white mb-5">Experience the epitome of luxury hospitality. Book your unforgettable stay with us now.</p>
+                    <a href="#" class="btn btn-gold btn-lg me-3" data-bs-toggle="modal" data-bs-target="#bookingModal">Book Now</a>
+                    <a href="contact.html" class="btn btn-outline-light btn-lg">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer bg-dark text-light py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <h5 class="text-gold mb-4">
+                        <i class="bi bi-gem me-2"></i>LuxeStay Hotel
+                    </h5>
+                    <p>Where luxury meets comfort, and every stay becomes an unforgettable experience. We redefine hospitality with personalized service and attention to detail.</p>
+                    <div class="social-links">
+                        <a href="#" class="me-3"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="me-3"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="me-3"><i class="bi bi-twitter"></i></a>
+                        <a href="#"><i class="bi bi-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2">
+                    <h6 class="text-gold mb-4">Quick Links</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-light">Home</a></li>
+                        <li><a href="rooms.html" class="text-light">Rooms</a></li>
+                        <li><a href="contact.html" class="text-light">Contact</a></li>
+                        <li><a href="#" class="text-light" data-bs-toggle="modal" data-bs-target="#feedbackModal">Feedback</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3">
+                    <h6 class="text-gold mb-4">Contact Info</h6>
+                    <ul class="list-unstyled">
+                        <li><i class="bi bi-geo-alt me-2"></i>123 Luxury Avenue, Downtown</li>
+                        <li><i class="bi bi-phone me-2"></i>+1 (555) 123-4567</li>
+                        <li><i class="bi bi-envelope me-2"></i>info@luxestay.com</li>
+                        <li><i class="bi bi-clock me-2"></i>24/7 Reception</li>
+                    </ul>
+                </div>
+                <div class="col-lg-3">
+                    <h6 class="text-gold mb-4">Newsletter</h6>
+                    <p>Stay updated with our latest offers and news.</p>
+                    <form class="newsletter-form">
+                        <div class="input-group mb-3">
+                            <input type="email" class="form-control" placeholder="Your email" required>
+                            <button class="btn btn-gold" type="submit">Subscribe</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <p class="mb-0">&copy; 2025 LuxeStay Hotel. All rights reserved. | Privacy Policy | Terms of Service</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Login Modal -->
+    <div class="modal fade" id="loginModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Guest Login</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form>
+                        <div class="mb-3">
+                            <label for="loginEmail" class="form-label">Email Address</label>
+                            <input type="email" class="form-control" id="loginEmail" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="loginPassword" class="form-label">Password</label>
+                            <input type="password" class="form-control" id="loginPassword" required>
+                        </div>
+                        <div class="mb-3 form-check">
+                            <input type="checkbox" class="form-check-input" id="rememberMe">
+                            <label class="form-check-label" for="rememberMe">Remember me</label>
+                        </div>
+                        <button type="submit" class="btn btn-gold w-100 mb-3">Login</button>
+                        <div class="text-center">
+                            <a href="#" data-bs-toggle="modal" data-bs-target="#registerModal" data-bs-dismiss="modal">Don't have an account? Register</a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Register Modal -->
+    <div class="modal fade" id="registerModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Create Account</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form>
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="mb-3">
+                                    <label for="registerFirstName" class="form-label">First Name</label>
+                                    <input type="text" class="form-control" id="registerFirstName" required>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="mb-3">
+                                    <label for="registerLastName" class="form-label">Last Name</label>
+                                    <input type="text" class="form-control" id="registerLastName" required>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label for="registerEmail" class="form-label">Email Address</label>
+                            <input type="email" class="form-control" id="registerEmail" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="registerPhone" class="form-label">Phone Number</label>
+                            <input type="tel" class="form-control" id="registerPhone" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="registerPassword" class="form-label">Password</label>
+                            <input type="password" class="form-control" id="registerPassword" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="confirmPassword" class="form-label">Confirm Password</label>
+                            <input type="password" class="form-control" id="confirmPassword" required>
+                        </div>
+                        <div class="mb-3 form-check">
+                            <input type="checkbox" class="form-check-input" id="agreeTerms" required>
+                            <label class="form-check-label" for="agreeTerms">I agree to the Terms of Service</label>
+                        </div>
+                        <button type="submit" class="btn btn-gold w-100 mb-3">Create Account</button>
+                        <div class="text-center">
+                            <a href="#" data-bs-toggle="modal" data-bs-target="#loginModal" data-bs-dismiss="modal">Already have an account? Login</a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Booking Modal -->
+    <div class="modal fade" id="bookingModal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Quick Reservation</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form>
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="mb-3">
+                                    <label for="checkIn" class="form-label">Check-in Date</label>
+                                    <input type="date" class="form-control" id="checkIn" required>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="mb-3">
+                                    <label for="checkOut" class="form-label">Check-out Date</label>
+                                    <input type="date" class="form-control" id="checkOut" required>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="mb-3">
+                                    <label for="guests" class="form-label">Number of Guests</label>
+                                    <select class="form-select" id="guests" required>
+                                        <option value="">Select guests</option>
+                                        <option value="1">1 Guest</option>
+                                        <option value="2">2 Guests</option>
+                                        <option value="3">3 Guests</option>
+                                        <option value="4">4 Guests</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="mb-3">
+                                    <label for="roomType" class="form-label">Room Type</label>
+                                    <select class="form-select" id="roomType" required>
+                                        <option value="">Select room type</option>
+                                        <option value="deluxe">Deluxe Room</option>
+                                        <option value="suite">Executive Suite</option>
+                                        <option value="presidential">Presidential Suite</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label for="specialRequests" class="form-label">Special Requests</label>
+                            <textarea class="form-control" id="specialRequests" rows="3" placeholder="Any special requirements or preferences..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-gold w-100">Check Availability</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Feedback Modal -->
+    <div class="modal fade" id="feedbackModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Guest Feedback</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form>
+                        <div class="mb-3">
+                            <label for="feedbackName" class="form-label">Your Name</label>
+                            <input type="text" class="form-control" id="feedbackName" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="feedbackEmail" class="form-label">Email Address</label>
+                            <input type="email" class="form-control" id="feedbackEmail" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Overall Rating</label>
+                            <div class="rating-stars">
+                                <i class="bi bi-star rating-star" data-rating="1"></i>
+                                <i class="bi bi-star rating-star" data-rating="2"></i>
+                                <i class="bi bi-star rating-star" data-rating="3"></i>
+                                <i class="bi bi-star rating-star" data-rating="4"></i>
+                                <i class="bi bi-star rating-star" data-rating="5"></i>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label for="feedbackMessage" class="form-label">Your Feedback</label>
+                            <textarea class="form-control" id="feedbackMessage" rows="4" placeholder="Tell us about your experience..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-gold w-100">Submit Feedback</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
